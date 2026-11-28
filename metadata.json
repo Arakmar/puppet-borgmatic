@@ -1,6 +1,6 @@
 {
   "name": "arakmar-borgmatic",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Yoann Laissus",
   "summary": "Borgmatic configurations, systemd timers and the Borg repositories they back up to",
   "license": "GPL-3.0-or-later",
@@ -14,7 +14,7 @@
     },
     {
       "name": "puppet/systemd",
-      "version_requirement": ">= 8.2.0 < 11.0.0"
+      "version_requirement": ">= 8.2.0 < 12.0.0"
     }
   ],
   "operatingsystem_support": [

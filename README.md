@@ -49,8 +49,7 @@ Clients can export their repositories and keys to their backup servers.
   is no longer tested.
 * [puppetlabs/stdlib](https://forge.puppet.com/modules/puppetlabs/stdlib) 9.x
   or 10.x and [puppet/systemd](https://forge.puppet.com/modules/puppet/systemd)
-  8.2 or later. Its current release (10.2.0) does not declare OpenVox 9 yet,
-  the module is unit tested on OpenVox 9 with it.
+  8.2 to 11.x.
 * On the clients, borgmatic 1.8 or later, the first release reading the flat
   configuration format, and systemd for `borgmatic::timer`. An option is only
   accepted by the borgmatic releases that know it, `commands` for instance

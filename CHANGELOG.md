@@ -2,10 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## Release 1.1.0
 
 **Features**
 
+* puppet/systemd 11.x is accepted.
 * OpenVox 9 support. Perforce Puppet 8 is no longer tested.
 * RHEL 10 is declared in metadata.json, now that it has fact sets to unit
   test it.
